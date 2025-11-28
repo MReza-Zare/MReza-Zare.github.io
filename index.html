@@ -3,26 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammadreza | Links</title>
+    <title>Mohammadreza | Developer & Creator</title>
+    
+    <meta name="description" content="Personal links for Mohammadreza - Developer, Writer, and Creator.">
+    <meta property="og:title" content="Mohammadreza's Links">
+    <meta property="og:description" content="Connect with me on social media, GitHub, and Substack.">
+    <meta property="og:url" content="https://mreza-zare.github.io/">
+    <meta property="og:type" content="website">
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
     <style>
         /* Dark Theme Variables */
         :root {
-            --bg-gradient-start: #0f172a; /* Very Dark Blue/Grey */
-            --bg-gradient-end: #1e293b;   /* Slightly Lighter */
-            --card-bg: #1f2937;           /* Dark Card Background */
-            --text-main: #f9fafb;         /* White Text */
-            --text-sub: #9ca3af;          /* Light Grey Text */
-            --btn-bg: #374151;            /* Button Background */
-            --btn-border: #4b5563;        /* Button Border */
+            --bg-gradient-start: #0f172a;
+            --bg-gradient-end: #1e293b;
+            --card-bg: #1f2937;
+            --text-main: #f9fafb;
+            --text-sub: #9ca3af;
+            --btn-bg: #374151;
+            --btn-border: #4b5563;
             --hover-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+            --accent-color: #3b82f6; /* رنگ آبی برای تاکید */
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -35,7 +40,6 @@
             color: var(--text-main);
         }
 
-        /* Profile Container */
         .container {
             background-color: var(--card-bg);
             padding: 40px 30px;
@@ -47,38 +51,29 @@
             border: 1px solid #374151;
         }
 
-        /* Profile Image */
-        .avatar {
+        /* 2. Styles for Monogram (جایگزین عکس) */
+        .profile-monogram {
             width: 100px;
             height: 100px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid #374151;
-            margin-bottom: 15px;
-            background-color: #374151;
-        }
-
-        /* Text Styles */
-        h1 {
-            font-size: 1.5rem;
+            background: linear-gradient(135deg, #374151, #111827);
             color: var(--text-main);
-            margin-bottom: 5px;
-        }
-
-        p.bio {
-            color: var(--text-sub);
-            font-size: 0.95rem;
-            margin-bottom: 30px;
-        }
-
-        /* Links List */
-        .links {
+            border-radius: 50%;
             display: flex;
-            flex-direction: column;
-            gap: 15px;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 0 auto 15px auto;
+            border: 3px solid #4b5563;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
         }
 
-        /* Button Styles */
+        h1 { font-size: 1.5rem; margin-bottom: 5px; letter-spacing: 0.5px; }
+        
+        p.bio { color: var(--text-sub); font-size: 0.95rem; margin-bottom: 30px; }
+
+        .links { display: flex; flex-direction: column; gap: 15px; }
+
         .link-btn {
             display: flex;
             align-items: center;
@@ -91,46 +86,43 @@
             text-decoration: none;
             color: var(--text-main);
             font-weight: 600;
-            transition: all 0.3s ease;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
-        .link-btn i {
-            position: absolute;
-            left: 20px;
-            font-size: 1.2rem;
-        }
+        .link-btn i { position: absolute; left: 20px; font-size: 1.2rem; }
 
-        /* Specific Colors on Hover */
         .link-btn:hover {
-            transform: translateY(-2px);
+            transform: translateY(-3px);
             box-shadow: var(--hover-shadow);
             border-color: transparent;
         }
 
-        .link-btn.email:hover { background-color: #EA4335; border-color: #EA4335; }
-        .link-btn.x:hover { background-color: #000000; border-color: #000000; }
-        .link-btn.linkedin:hover { background-color: #0077b5; border-color: #0077b5; }
-        .link-btn.github:hover { background-color: #6e5494; border-color: #6e5494; } /* GitHub purple for better contrast on dark */
-        .link-btn.substack:hover { background-color: #FF6719; border-color: #FF6719; }
-        .link-btn.telegram:hover { background-color: #0088cc; border-color: #0088cc; }
+        /* Brand Colors on Hover */
+        .link-btn.email:hover { background-color: #EA4335; }
+        .link-btn.x:hover { background-color: #000000; }
+        .link-btn.linkedin:hover { background-color: #0077b5; }
+        .link-btn.github:hover { background-color: #6e5494; }
+        .link-btn.substack:hover { background-color: #FF6719; }
+        .link-btn.telegram:hover { background-color: #2AABEE; }
 
-        @media (max-width: 480px) {
-            .container {
-                padding: 30px 20px;
-            }
+        /* Footer Style */
+        .footer {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #6b7280;
         }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <img src="https://ui-avatars.com/api/?name=Mohammad+Reza&background=374151&color=fff&size=128" alt="Mohammadreza" class="avatar">
+        <div class="profile-monogram">MR</div>
         
-        <h1>Mohammadreza Zare</h1>
-        <p class="bio">Exploring & Building</p>
+        <h1>Mohammadreza</h1>
+        <p class="bio">Developer & Creator</p>
 
         <div class="links">
-            <a href="mailto:zaremrz2206@gmail.com" class="link-btn email" target="_blank">
+            <a href="mailto:zaremrz2206@gmail.com" class="link-btn email">
                 <i class="fa-regular fa-envelope"></i>
                 Email Me
             </a>
@@ -159,6 +151,10 @@
                 <i class="fa-brands fa-telegram"></i>
                 Telegram
             </a>
+        </div>
+
+        <div class="footer">
+            2025 Mohammadreza
         </div>
     </div>
 
